@@ -14,10 +14,13 @@ jwtio --secret a-string-secret-at-least-256-bits-long eyJhbGciOiJIUzI1NiIsInR5cC
 Requires zig v0.16.
 
 ```
-$ zig build --release=safe
+$ zig build --release=fast
 
 $ cp ./zig-out/bin/jwtio ~/.local/bin/
 ```
 
 ## Todo
 - [ ] Verify signing:
+- [x] Parse exp/iat timestamp:
+- [x] Syntax highlight
+

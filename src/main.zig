@@ -4,6 +4,7 @@ const Io = std.Io;
 const decoder = @import("decoder.zig");
 
 pub fn main(init: std.process.Init) !void {
+    const color = true;
     // This is appropriate for anything that lives as long as the process.
     const arena: std.mem.Allocator = init.arena.allocator();
 
@@ -25,7 +26,7 @@ pub fn main(init: std.process.Init) !void {
 
     const jwt = args[1];
 
-    try decoder.decode(jwt, arena, stdout_writer);
+    try decoder.decode(jwt, color, arena, stdout_writer);
 
     try stdout_writer.flush();
 }
