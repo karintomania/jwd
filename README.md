@@ -1,5 +1,5 @@
 # jwd
-Simple CLI tool to decode JWTs.
+Simple CLI tool to decode JWTs written in zig.
 
 ## Usage
 ```
@@ -11,6 +11,7 @@ jwd --secret a-string-secret-at-least-256-bits-long eyJhbGciOiJIUzI1NiIsInR5cCI6
 ```
 
 The output is formatted and coloured json.
+<img width="696" height="405" alt="Screenshot 2026-08-14 at 14 47 06" src="https://github.com/user-attachments/assets/f8fbda94-a369-473e-9070-51b18ce3b313" />
 
 ## Installation
 Requires zig v0.16.
