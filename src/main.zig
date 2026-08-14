@@ -32,6 +32,6 @@ pub fn main(init: std.process.Init) !void {
 }
 
 fn show_usage(writer: *std.Io.Writer) !void {
-    try writer.print("Usage: jwtio [jwt]\n", .{});
+    try writer.print("Usage: jwd [jwt]\n", .{});
     try writer.flush();
 }
